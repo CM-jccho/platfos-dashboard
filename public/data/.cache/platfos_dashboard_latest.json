@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:55:18",
+  "generated_at": "2026-11-30T12:24:14",
   "issues": [
     {
       "type": "작업",
@@ -311,19 +311,6 @@
       "due": "",
       "priority": "Medium",
       "start": "",
-      "parent": "PG-4026"
-    },
-    {
-      "type": "작업",
-      "key": "PG-4564",
-      "title": "[CMS·파트너센터][BE] 주문 수집 > GMARKET 실주문이 수집되지 않음(RequestOrder 0건) 원인 확인 및 빈 응답 처리 보완",
-      "status": "진행중",
-      "comp": "",
-      "label": "core",
-      "owner": "정광희",
-      "due": "",
-      "priority": "Medium",
-      "start": "2026-10-27",
       "parent": "PG-4026"
     },
     {
