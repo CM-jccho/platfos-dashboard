@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-04T06:09:03",
+  "generated_at": "2026-12-04T19:47:47",
   "issues": [
+    {
+      "type": "하위 작업",
+      "key": "PG-4774",
+      "title": "[버그][스테이징 QA] 파트너센터 지류상품권 — 판매중지 상품이 상품 탭에 노출되고 직접 발행 가능",
+      "status": "대기",
+      "comp": "",
+      "label": "s6",
+      "owner": "장석원",
+      "due": "",
+      "priority": "Medium",
+      "start": "",
+      "parent": "PG-4768"
+    },
+    {
+      "type": "하위 작업",
+      "key": "PG-4773",
+      "title": "[버그][스테이징 QA] 파트너센터·CMS 지류상품권 조회 — 상태 선택지에 부분사용 노출 및 발행대기·발행실패 누락",
+      "status": "대기",
+      "comp": "",
+      "label": "s6",
+      "owner": "장석원",
+      "due": "",
+      "priority": "Medium",
+      "start": "",
+      "parent": "PG-4768"
+    },
     {
       "type": "작업",
       "key": "PG-4768",
       "title": "[QA] 파트너센터 및 CMS 플러스스테이징 테스트",
-      "status": "대기",
+      "status": "진행중",
       "comp": "",
       "label": "s6",
       "owner": "김명수",
       "due": "2026-12-09",
       "priority": "Medium",
       "start": "2026-12-07",
-      "parent": "PG-4746"
-    },
-    {
-      "type": "작업",
-      "key": "PG-4767",
-      "title": "[BE][파트너센터 | CMS] 지류상품권 v2 보완 및 CMS API",
-      "status": "진행중",
-      "comp": "",
-      "label": "s6",
-      "owner": "장석원",
-      "due": "2026-12-07",
-      "priority": "Medium",
-      "start": "2026-12-02",
-      "parent": "PG-4746"
-    },
-    {
-      "type": "작업",
-      "key": "PG-4765",
-      "title": "[FE][CMS] 지류상품권 UI",
-      "status": "진행중",
-      "comp": "",
-      "label": "s6",
-      "owner": "장석원",
-      "due": "2026-12-03",
-      "priority": "Medium",
-      "start": "2026-12-02",
       "parent": "PG-4746"
     },
     {
@@ -117,19 +117,6 @@
       "priority": "Medium",
       "start": "",
       "parent": "PG-3552"
-    },
-    {
-      "type": "작업",
-      "key": "PG-4754",
-      "title": "[FE][파트너센터] 지류상품권 UI ",
-      "status": "진행중",
-      "comp": "",
-      "label": "s6",
-      "owner": "장석원",
-      "due": "2026-12-04",
-      "priority": "Medium",
-      "start": "2026-11-27",
-      "parent": "PG-4746"
     },
     {
       "type": "에픽",
