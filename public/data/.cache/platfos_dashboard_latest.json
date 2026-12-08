@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-08T16:15:56",
+  "generated_at": "2026-12-08T16:39:57",
   "issues": [
+    {
+      "type": "하위 작업",
+      "key": "PG-4790",
+      "title": "[S6][상품권 웹] 상품권 발행취소 번호의 배지가 「사용 불가」가 아닌 「정지(해지)」로 노출",
+      "status": "대기",
+      "comp": "",
+      "label": "s6",
+      "owner": "장석원",
+      "due": "",
+      "priority": "Medium",
+      "start": "",
+      "parent": "PG-4768"
+    },
     {
       "type": "하위 작업",
       "key": "PG-4789",
