@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-09T15:05:50",
+  "generated_at": "2026-12-10T18:56:00",
   "issues": [
     {
-      "type": "하위 작업",
-      "key": "PG-4791",
-      "title": "[기능 개선] 지류상품권 발송 이력에 최종 수신 수단(알림톡/문자) 표기",
-      "status": "대기",
+      "type": "에픽",
+      "key": "PG-4794",
+      "title": "[Expand][S8] 토스플레이스 연동 분석 및 기획",
+      "status": "진행중",
       "comp": "",
-      "label": "s6",
-      "owner": "장석원",
-      "due": "",
+      "label": "s8,expand",
+      "owner": "최다솔",
+      "due": "2026-12-31",
       "priority": "Medium",
-      "start": "",
-      "parent": "PG-4768"
+      "start": "2026-12-09",
+      "parent": ""
     },
     {
-      "type": "하위 작업",
-      "key": "PG-4790",
-      "title": "[S6][상품권 웹] 상품권 발행취소 번호의 배지가 「사용 불가」가 아닌 「정지(해지)」로 노출",
-      "status": "검토 중",
+      "type": "작업",
+      "key": "PG-4792",
+      "title": "[파트너센터] 매장선물하기 리뉴얼 : 모바일친화적으로 개선",
+      "status": "대기",
       "comp": "",
-      "label": "s6",
-      "owner": "장석원",
-      "due": "",
+      "label": "lite,ux,grow",
+      "owner": "김가영",
+      "due": "2026-12-14",
       "priority": "Medium",
-      "start": "",
-      "parent": "PG-4768"
+      "start": "2026-12-09",
+      "parent": "PG-4782"
     },
     {
       "type": "하위 작업",
@@ -52,19 +52,6 @@
       "priority": "Medium",
       "start": "2026-12-07",
       "parent": "PG-4782"
-    },
-    {
-      "type": "작업",
-      "key": "PG-4787",
-      "title": "[기능 보완] 상품권 관리 > 상품권 사용/취소 — 상품권 번호 입력칸을 영문 대·소문자·숫자 16~20자 단일 입력으로 변경 요청",
-      "status": "검토 중",
-      "comp": "",
-      "label": "s6",
-      "owner": "장석원",
-      "due": "",
-      "priority": "Medium",
-      "start": "2026-12-09",
-      "parent": "PG-4746"
     },
     {
       "type": "에픽",
