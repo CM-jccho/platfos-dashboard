@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-10T18:56:00",
+  "generated_at": "2026-12-14T18:40:13",
   "issues": [
+    {
+      "type": "작업",
+      "key": "PG-4796",
+      "title": "[CMS][BE] 상품 수정 > 등록 후 상품권 유형 변경 허용(CMS 한정)",
+      "status": "비활성화",
+      "comp": "",
+      "label": "",
+      "owner": "장석원",
+      "due": "2026-12-15",
+      "priority": "Medium",
+      "start": "2026-12-14",
+      "parent": ""
+    },
     {
       "type": "에픽",
       "key": "PG-4794",
