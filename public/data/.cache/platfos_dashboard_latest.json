@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:40:13",
+  "generated_at": "2026-12-16T00:40:01",
   "issues": [
     {
       "type": "작업",
@@ -31,37 +31,24 @@
       "type": "작업",
       "key": "PG-4792",
       "title": "[파트너센터] 매장선물하기 리뉴얼 : 모바일친화적으로 개선",
-      "status": "대기",
+      "status": "진행중",
       "comp": "",
       "label": "lite,ux,grow",
       "owner": "김가영",
-      "due": "2026-12-14",
+      "due": "2026-12-18",
       "priority": "Medium",
       "start": "2026-12-09",
       "parent": "PG-4782"
     },
     {
-      "type": "하위 작업",
-      "key": "PG-4789",
-      "title": "[버그][스테이징 QA] 지류상품권 — 유효기간 도래 알림톡(만료 30·15·7일 전, 오전 10시)이 12/8에 발송되지 않음 (S6-05-W-03)",
-      "status": "검토 중",
-      "comp": "",
-      "label": "s6",
-      "owner": "장석원",
-      "due": "",
-      "priority": "Medium",
-      "start": "",
-      "parent": "PG-4768"
-    },
-    {
       "type": "작업",
       "key": "PG-4788",
-      "title": "[파트너센터] 대시보드 리뉴얼: 목적별 시작 가이드와 서비스 현황 개선",
+      "title": "[파트너센터] 대시보드 리뉴얼: 서비스 현황 개선",
       "status": "진행중",
       "comp": "",
       "label": "lite,ux,grow",
       "owner": "김가영",
-      "due": "2026-12-11",
+      "due": "2026-12-18",
       "priority": "Medium",
       "start": "2026-12-07",
       "parent": "PG-4782"
@@ -93,19 +80,6 @@
       "parent": "PG-4768"
     },
     {
-      "type": "작업",
-      "key": "PG-4768",
-      "title": "[QA] 파트너센터 및 CMS 플러스스테이징 테스트",
-      "status": "진행중",
-      "comp": "",
-      "label": "s6",
-      "owner": "김명수",
-      "due": "2026-12-09",
-      "priority": "Medium",
-      "start": "2026-12-07",
-      "parent": "PG-4746"
-    },
-    {
       "type": "하위 작업",
       "key": "PG-4763",
       "title": "[시안 변경] 예약 시간 설정 요약에 예약 타임 전체 노출",
@@ -130,19 +104,6 @@
       "priority": "Medium",
       "start": "2026-11-30",
       "parent": "PG-4735"
-    },
-    {
-      "type": "작업",
-      "key": "PG-4760",
-      "title": "[영업] 커머스·브랜드 D2C/ 구독 플랫폼 발송 대상 수집 및 포스터제작",
-      "status": "진행중",
-      "comp": "",
-      "label": "",
-      "owner": "최다솔",
-      "due": "2026-12-11",
-      "priority": "Medium",
-      "start": "2026-11-30",
-      "parent": "PG-4750"
     },
     {
       "type": "작업",
@@ -179,19 +140,6 @@
       "label": "",
       "owner": "최다솔",
       "due": "2026-12-31",
-      "priority": "Medium",
-      "start": "2026-11-25",
-      "parent": ""
-    },
-    {
-      "type": "에픽",
-      "key": "PG-4746",
-      "title": "[S6] 지류·모바일 겸용 상품권 발행 기능 신규 구축",
-      "status": "진행중",
-      "comp": "",
-      "label": "s6",
-      "owner": "김명수",
-      "due": "2026-12-09",
       "priority": "Medium",
       "start": "2026-11-25",
       "parent": ""
@@ -1846,6 +1794,19 @@
       "priority": "Medium",
       "start": "",
       "parent": "PG-2862"
+    },
+    {
+      "type": "에픽",
+      "key": "PG-2255",
+      "title": "[Grow][S2] 상품 판매기간 설정 기능",
+      "status": "대기",
+      "comp": "cms-product,partners-product",
+      "label": "dispf-C-check,grow,grp-Grow,ops,s2,triage-2026Q3,triage-C",
+      "owner": "최다솔",
+      "due": "",
+      "priority": "Medium",
+      "start": "",
+      "parent": ""
     },
     {
       "type": "에픽",
