@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-16T00:40:01",
+  "generated_at": "2026-12-18T09:58:15",
   "issues": [
+    {
+      "type": "작업",
+      "key": "PG-4797",
+      "title": "[파트너센터] Cafe24 리뉴얼 ",
+      "status": "진행중",
+      "comp": "",
+      "label": "lite,ux,grow",
+      "owner": "",
+      "due": "",
+      "priority": "Medium",
+      "start": "2026-12-17",
+      "parent": "PG-4782"
+    },
     {
       "type": "작업",
       "key": "PG-4796",
@@ -38,19 +51,6 @@
       "due": "2026-12-18",
       "priority": "Medium",
       "start": "2026-12-09",
-      "parent": "PG-4782"
-    },
-    {
-      "type": "작업",
-      "key": "PG-4788",
-      "title": "[파트너센터] 대시보드 리뉴얼: 서비스 현황 개선",
-      "status": "진행중",
-      "comp": "",
-      "label": "lite,ux,grow",
-      "owner": "김가영",
-      "due": "2026-12-18",
-      "priority": "Medium",
-      "start": "2026-12-07",
       "parent": "PG-4782"
     },
     {
