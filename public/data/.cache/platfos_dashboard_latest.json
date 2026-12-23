@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T09:41:23",
+  "generated_at": "2026-12-23T10:42:40",
   "issues": [
     {
       "type": "작업",
       "key": "PG-4797",
       "title": "[파트너센터] Cafe24 리뉴얼 ",
-      "status": "진행중",
+      "status": "비활성화",
       "comp": "",
       "label": "lite,ux,grow",
       "owner": "김가영",
@@ -1819,19 +1819,6 @@
       "due": "",
       "priority": "Medium",
       "start": "",
-      "parent": ""
-    },
-    {
-      "type": "에픽",
-      "key": "PG-1085",
-      "title": "💻 [Run][S7] Pongift 1.0 웰컴저축은행 마이그레이션",
-      "status": "협의대기",
-      "comp": "infra-security",
-      "label": "Tier1,dispf-C-hold,grp-Run,run,s7,triage-2026Q3,triage-C,개발확인필요",
-      "owner": "박창용",
-      "due": "2026-12-03",
-      "priority": "Medium",
-      "start": "2026-02-02",
       "parent": ""
     },
     {
