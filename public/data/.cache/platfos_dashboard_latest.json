@@ -1,19 +1,6 @@
 {
-  "generated_at": "2026-12-23T10:42:40",
+  "generated_at": "2026-12-25T10:44:01",
   "issues": [
-    {
-      "type": "작업",
-      "key": "PG-4797",
-      "title": "[파트너센터] Cafe24 리뉴얼 ",
-      "status": "비활성화",
-      "comp": "",
-      "label": "lite,ux,grow",
-      "owner": "김가영",
-      "due": "",
-      "priority": "Medium",
-      "start": "2026-12-17",
-      "parent": "PG-4782"
-    },
     {
       "type": "작업",
       "key": "PG-4796",
@@ -39,19 +26,6 @@
       "priority": "Medium",
       "start": "2026-12-09",
       "parent": ""
-    },
-    {
-      "type": "작업",
-      "key": "PG-4792",
-      "title": "[파트너센터] 매장선물하기 리뉴얼 : 모바일친화적으로 개선",
-      "status": "진행중",
-      "comp": "",
-      "label": "lite,ux,grow",
-      "owner": "김가영",
-      "due": "2026-12-23",
-      "priority": "Medium",
-      "start": "2026-12-09",
-      "parent": "PG-4782"
     },
     {
       "type": "에픽",
